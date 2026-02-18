@@ -1,0 +1,8 @@
+Algoritmo       | Tamanho | Tempo (ms) | Comparacoes  | Movimentacoes
+----------------------------------------------------------------------
+Bubble Sort     | 100     | 0.00       | 4950         | 4950
+Bubble Sort     | 1000    | 2.00       | 499500       | 499500
+Bubble Sort     | 10000   | 185.00     | 49995000     | 49995000
+Selection Sort  | 100     | 0.00       | 4950         | 50
+Selection Sort  | 1000    | 1.00       | 499500       | 500
+Selection Sort  | 10000   | 97.00      | 49995000     | 5000
